@@ -1,0 +1,10 @@
+*{box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{margin:0;min-height:100vh;background:linear-gradient(135deg,#667eea,#764ba2);display:flex;justify-content:center;align-items:center;}
+.app{width:90%;max-width:900px;}
+h1{text-align:center;color:white;}
+.card{background:white;padding:20px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.2);margin-bottom:20px;}
+input{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:1px solid #ccc;}
+button{width:100%;padding:12px;background:linear-gradient(135deg,#667eea,#764ba2);border:none;border-radius:8px;color:white;cursor:pointer;}
+table{width:100%;border-collapse:collapse;}
+th,td{padding:12px;border-bottom:1px solid #eee;}
+.error{color:red;font-size:13px;}
